@@ -1,71 +1,150 @@
-# Motolantic
+<!--
+  Motolantic | Public project introduction
+  Keep claims aligned with the repository's documented and verifiable status.
+-->
 
-**Global Parts. Local Confidence.**  
-*Suku cadang dunia. Kepastian untuk mobilmu.*
+<div align="center">
 
-> Keahlian bengkel. Jangkauan global.
+# MOTOLANTIC
 
-Motolantic adalah startup Indonesia yang mengembangkan layanan pencarian dan pengadaan suku cadang otomotif untuk bengkel independen dan pemilik mobil. Pelanggan dapat memulai dari nomor part, foto komponen, atau data kendaraan; Motolantic membantu memeriksa kebutuhan, mencari sumber, dan menjelaskan biaya serta estimasi pengadaannya.
+### Global Parts. Local Confidence.
 
-**Penggagas dan pendiri:** Tydi Humaini (Ted/Tedy), mekanik mobil berpengalaman.  
-**Nama perusahaan dalam perencanaan:** PT Motolantic Teknologi Nusantara.  
-**Pembaruan dokumentasi:** 22 Oktober 2026.
+**Automotive expertise, connected to a wider world.**
 
-Nama PT merupakan identitas dalam perencanaan. Dokumen yang tersedia belum membuktikan pendirian badan hukum, persetujuan nama, atau pendaftaran merek.
+An Indonesia-born automotive spare-parts sourcing initiative built around one simple idea: finding the right part should feel less uncertain.
 
-## Status repository
+[Website](https://www.motolantic.site) · [Repository](https://github.com/Motolantic/Motolantic)
 
-Repo ini menyimpan dokumentasi proyek, keputusan, dan arsip pemulihan. Saat pembaruan ini disusun, repo belum memuat kode aplikasi, manifest dependensi, database, atau konfigurasi deployment produksi. Website dan simulasi pesanan pernah dikerjakan di luar repo ini; sumbernya belum tersedia di sini untuk diverifikasi.
+<br/>
 
-Dokumentasi membedakan keputusan, rancangan, laporan perkembangan dari pendiri, dan kemampuan yang terbukti melalui sumber atau sistem terkait. Pembaruan ini adalah sinkronisasi dokumentasi, bukan peluncuran aplikasi.
+![Project](https://img.shields.io/badge/project-automotive%20technology-263746?style=flat-square)
+![Origin](https://img.shields.io/badge/origin-Indonesia-9B2D30?style=flat-square)
+![Repository](https://img.shields.io/badge/repository-documentation%20%26%20project%20records-596579?style=flat-square)
 
-## Mulai membaca
+</div>
 
-| Dokumen | Isi |
+---
+
+## About Motolantic
+
+**Motolantic** is an Indonesian startup initiative developing a service for discovering and sourcing automotive spare parts for independent workshops and vehicle owners.
+
+A request can begin with a part number, a component photo, or vehicle details. The intended service helps clarify the requirement, investigate potential suppliers, and present sourcing costs and estimated arrival times before a customer decides whether to proceed.
+
+The project brings practical workshop experience together with a global sourcing perspective.
+
+| | |
 |---|---|
-| [Profil perusahaan](docs/COMPANY_PROFILE.md) | Identitas, visi, pelanggan, model usaha, merek, dan pendiri |
-| [Produk dan operasi](docs/PRODUCT_AND_OPERATIONS.md) | Permintaan part, kecocokan, penawaran, pesanan, dan tindak lanjut |
-| [Web Platform](docs/WEB_PLATFORM.md) | Empat area berbasis peran, layanan bersama, dan pilihan arsitektur |
-| [AI Operations dan MotoSol](docs/AI_OPERATIONS.md) | Tenaga kerja AI, koordinasi Slack, otorisasi, dan sumber kebenaran |
-| [Studio kreatif dan media](docs/CREATIVE_MEDIA_STUDIO.md) | Rencana produksi video dan peran empat repo studio |
-| [Status dan roadmap](docs/STATUS_AND_ROADMAP.md) | Bukti yang tersedia, hal terbuka, dan tahapan implementasi |
-| [Indeks arsip](archives/README.md) | Checkpoint bertanggal dan cara membaca riwayat |
-| [Panduan arsip](docs/ARCHIVE_GUIDE.md) | Pembaruan, pemulihan, dan sumber dokumen |
-| [Catatan perubahan](CHANGELOG.md) | Perubahan dokumentasi repository |
+| **Founder** | Tydi Humaini (Ted / Tedy) |
+| **Founder background** | Automotive mechanic |
+| **Planned company identity** | PT Motolantic Teknologi Nusantara |
+| **Country of origin** | Indonesia |
+| **Project website** | [motolantic.site](https://www.motolantic.site) |
 
-## Alur layanan
+> **A note on legal status:** PT Motolantic Teknologi Nusantara is a planned company identity. The materials in this repository do not establish that the legal entity has been incorporated, that the company name has been approved, or that the trademark has been registered.
 
-Permintaan pelanggan → klarifikasi kendaraan dan komponen → pemeriksaan kecocokan → pencarian pemasok → penawaran biaya dan ETA → persetujuan pelanggan → pemesanan → pengiriman → penerimaan dan tindak lanjut.
+## The idea
 
-Model awal berfokus pada layanan berbantuan manusia. Peran Motolantic sebagai perantara atau penjual langsung perlu ditetapkan pada masing-masing skema transaksi.
+Finding a spare part is not always as simple as searching for a product name. A correct-looking listing may still be the wrong variant, an unclear source may create procurement risk, and an attractive price may not reflect the full landed cost.
 
-## Fokus awal
+Motolantic is being designed to make that process more understandable:
 
-- Kaki-kaki dan suspensi, termasuk shockbreaker.
-- Fuel pump, busi, dan ignition coil.
-- Kelistrikan, termasuk alternator.
-- Arah kendaraan: Avanza, Innova Reborn/Zenix, Supra modern, Pajero Sport, Xpander, dan BYD Atto 1.
+1. **Identify** — start with a part number, photo, or vehicle information.
+2. **Verify** — clarify the component and its compatibility requirements.
+3. **Source** — investigate potential suppliers and available options.
+4. **Estimate** — explain expected costs and estimated arrival time.
+5. **Confirm** — let the customer review the offer before an order proceeds.
+6. **Follow through** — track procurement, delivery, receipt, and after-order communication.
 
-Daftar ini menunjukkan fokus pengembangan, bukan jaminan stok atau kecocokan untuk semua varian.
+The initial operating model is human-assisted. Motolantic's role in each transaction—as an intermediary or a direct seller—must be defined according to the applicable transaction model.
 
-## Checkpoint teknologi yang dipertahankan
+## Initial areas of focus
 
-| Kategori | Kandidat Status Kuat | Status keputusan |
+**Parts and systems**
+- Suspension and chassis components, including shock absorbers.
+- Fuel pumps, spark plugs, and ignition coils.
+- Electrical components, including alternators.
+
+**Initial vehicle direction**
+- Toyota Avanza
+- Toyota Innova Reborn and Innova Zenix
+- Modern Toyota Supra
+- Mitsubishi Pajero Sport
+- Mitsubishi Xpander
+- BYD Atto 1
+
+This is a development focus, not a representation of current inventory or a guarantee of fitment for every model year, trim, or vehicle variant. Compatibility must be checked for each request.
+
+## Explore the project
+
+This repository is the public documentation and project-record hub for Motolantic. The documents below explain the business concept, product direction, technical decisions, and development history.
+
+| Document | What it covers |
+|---|---|
+| [Company Profile](docs/COMPANY_PROFILE.md) | Identity, vision, customers, business model, brand, and founder |
+| [Product & Operations](docs/PRODUCT_AND_OPERATIONS.md) | Part requests, compatibility, sourcing offers, orders, and follow-up |
+| [Web Platform](docs/WEB_PLATFORM.md) | Role-based workspaces, shared services, and architecture decisions |
+| [AI Operations & MotoSol](docs/AI_OPERATIONS.md) | AI workforce, Slack coordination, authorization, and systems of record |
+| [Creative Media Studio](docs/CREATIVE_MEDIA_STUDIO.md) | Media-production direction and the studio repository structure |
+| [Status & Roadmap](docs/STATUS_AND_ROADMAP.md) | Available evidence, open items, and implementation stages |
+| [Archive Index](archives/README.md) | Dated project checkpoints and historical records |
+| [Archive Guide](docs/ARCHIVE_GUIDE.md) | Documentation updates, recovery, and source references |
+| [Changelog](CHANGELOG.md) | Repository documentation changes |
+
+## Technology direction
+
+The current documented direction separates language-model assistance from business-critical execution:
+
+- **Web Platform:** TypeScript and Node.js.
+- **AI Operations:** Python.
+- **Planned business data layer:** PostgreSQL.
+- **Execution principle:** AI can assist and recommend; deterministic application logic performs calculations; backend authorization enforces permissions.
+
+These are documented architectural directions, not a claim that every component has been deployed or is operating in production.
+
+### Architecture research checkpoint
+
+The project has retained the following technology-evaluation checkpoint:
+
+| Area | Strong-status candidates | Checkpoint status |
 |---|---:|---|
-| Web Platform | 27 | Pencarian dikunci |
-| AI Operations | 15 | Pencarian dikunci |
-| Cybersecurity | 5 | Belum ditandai terkunci pada checkpoint lama |
-| Automotive Data | 1 | Pencarian sumber data ditunda |
-| **Total** | **48** | Kandidat evaluasi |
+| Web Platform | 27 | Research locked |
+| AI Operations | 15 | Research locked |
+| Cybersecurity | 5 | Not marked locked in the earlier checkpoint |
+| Automotive Data | 1 | Further source research deferred |
+| **Total** | **48** | **Evaluation candidates** |
 
-Daftar lengkap tersedia pada [checkpoint 12 Oktober](archives/checkpoints/Motolantic_Locked_Architecture_Checkpoint_2026-10-12.md). Status Kuat tidak berarti semua komponen dipasang. Pembaruan ini tidak membuka kembali pencarian Web Platform atau AI Operations dan tidak memasukkan repo studio media ke hitungan tersebut.
+The full record is available in the [12 October 2026 architecture checkpoint](archives/checkpoints/Motolantic_Locked_Architecture_Checkpoint_2026-10-12.md).
 
-Arah teknis: TypeScript/Node.js untuk web, Python untuk AI Operations, dan PostgreSQL sebagai sumber kebenaran bisnis yang direncanakan. AI merekomendasikan; kode deterministik menghitung; izin ditegakkan di backend.
+“Strong-status candidates” describes the outcome of the evaluation process; it does not mean that all listed technologies have been selected, installed, or deployed. The checkpoint does not include the separate creative-media studio repositories.
 
-## Kontribusi dan pemulihan
+## Repository scope & project transparency
 
-Baca [CONTRIBUTING.md](CONTRIBUTING.md) sebelum mengubah dokumentasi. Pertahankan checkpoint historis dan catat keputusan baru dalam dokumen bertanggal.
+This repository currently serves as a place for **project documentation, recorded decisions, and recovery archives**. It should not be mistaken for the complete source code of every Motolantic system.
 
-Repo bersifat publik: simpan hanya materi proyek yang layak dipublikasikan. Kredensial, webhook Slack, data pelanggan, transaksi nyata, dan dump database disimpan di sistem yang sesuai.
+The website and an order-flow simulation have been worked on outside this repository; their source code is not available here for verification. Documentation therefore distinguishes between:
 
-Belum ada lisensi penggunaan ulang yang ditetapkan untuk materi Motolantic. Komponen pihak ketiga mengikuti lisensinya masing-masing.
+- decisions and proposed designs;
+- progress reported by the founder;
+- capabilities supported by available source code or system evidence.
+
+A documentation update is not, by itself, evidence of a product launch or production deployment.
+
+## Contributing & responsible handling
+
+Before changing project documentation, please read [CONTRIBUTING.md](CONTRIBUTING.md). Preserve historical checkpoints and record new decisions in dated documents so that the project's reasoning remains traceable.
+
+This is a public repository. Only material suitable for public release should be committed here. Never commit credentials, Slack webhooks, customer information, real transaction records, or database dumps.
+
+**Licensing:** No general reuse license has been established for Motolantic's own materials in this repository. Third-party components remain subject to their respective licenses.
+
+---
+
+<div align="center">
+
+**Motolantic**  
+*Global Parts. Local Confidence.*
+
+Built from Indonesia, with a global outlook.
+
+</div>
