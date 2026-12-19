@@ -1,6 +1,6 @@
 <!--
-  Motolantic | Public project introduction
-  Keep claims aligned with the repository's documented and verifiable status.
+  Motolantic | Public project overview
+  Keep every public claim aligned with documented and verifiable project status.
 -->
 
 <div align="center">
@@ -11,138 +11,156 @@
 
 **Automotive expertise, connected to a wider world.**
 
-An Indonesia-born automotive spare-parts sourcing initiative built around one simple idea: finding the right part should feel less uncertain.
+An Indonesia-born automotive technology venture preparing a clearer way for workshops and vehicle owners to identify, verify, and source the parts they need.
 
-[Website](https://www.motolantic.site) · [Repository](https://github.com/Motolantic/Motolantic)
+[Website](https://www.motolantic.site) · [Main Repository](https://github.com/Motolantic/Motolantic) · [Web Platform](https://github.com/Motolantic/motolantic-web)
 
 <br/>
 
-![Project](https://img.shields.io/badge/project-automotive%20technology-263746?style=flat-square)
+![Project Stage](https://img.shields.io/badge/stage-business%20%26%20product%20preparation-10243A?style=flat-square)
 ![Origin](https://img.shields.io/badge/origin-Indonesia-9B2D30?style=flat-square)
-![Repository](https://img.shields.io/badge/repository-documentation%20%26%20project%20records-596579?style=flat-square)
+![Focus](https://img.shields.io/badge/focus-automotive%20parts%20sourcing-FF6B35?style=flat-square)
+![Repository](https://img.shields.io/badge/repository-public%20project%20documentation-667085?style=flat-square)
 
 </div>
 
 ---
 
-## About Motolantic
+## What is Motolantic?
 
-**Motolantic** is an Indonesian startup initiative developing a service for discovering and sourcing automotive spare parts for independent workshops and vehicle owners.
+**Motolantic** is an Indonesia-born automotive technology venture developing a service that connects practical workshop knowledge with a wider network of parts sources.
 
-A request can begin with a part number, a component photo, or vehicle details. The intended service helps clarify the requirement, investigate potential suppliers, and present sourcing costs and estimated arrival times before a customer decides whether to proceed.
+Finding a spare part can involve more than locating a product listing. The part must be identified correctly, its compatibility must be checked, the source must be assessed, and the full cost and delivery expectations must be understood.
 
-The project brings practical workshop experience together with a global sourcing perspective.
+Motolantic is being built to bring those steps into one more understandable process for **independent workshops and vehicle owners in Indonesia**.
 
-| | |
+> **Our principle:** A part is not the right part just because it looks right. Evidence, compatibility, and clear information matter.
+
+## What we are building
+
+The planned service combines human-led assistance with digital tools:
+
+| Step | What happens |
 |---|---|
-| **Founder** | Tydi Humaini (Ted / Tedy) |
-| **Founder background** | Automotive mechanic |
-| **Planned company identity** | PT Motolantic Teknologi Nusantara |
-| **Country of origin** | Indonesia |
-| **Project website** | [motolantic.site](https://www.motolantic.site) |
+| **01 · Identify** | Start with a part number, component photo, or vehicle details. |
+| **02 · Verify** | Clarify the required specification and check compatibility evidence. |
+| **03 · Source** | Research relevant local and international suppliers and available options. |
+| **04 · Quote** | Present the item, condition, source, cost components, and estimated arrival time. |
+| **05 · Confirm** | Let the customer review the offer and transaction terms before proceeding. |
+| **06 · Follow through** | Support order coordination, delivery updates, receipt checks, and after-order communication. |
 
-> **A note on legal status:** PT Motolantic Teknologi Nusantara is a planned company identity. The materials in this repository do not establish that the legal entity has been incorporated, that the company name has been approved, or that the trademark has been registered.
+The initial service scope is being prepared across the automotive parts categories selected during market planning. Vehicle coverage and part compatibility must be assessed for each request; no general model list or product image should be treated as a fitment guarantee.
 
-## The idea
+### How Motolantic approaches a parts request
 
-Finding a spare part is not always as simple as searching for a product name. A correct-looking listing may still be the wrong variant, an unclear source may create procurement risk, and an attractive price may not reflect the full landed cost.
+- **Technical context first.** A part number, vehicle year, variant, engine, position, and other relevant details help narrow the requirement.
+- **Evidence over assumptions.** Compatibility conclusions should show their basis and clearly identify what remains uncertain.
+- **Transparent offers.** Product cost, service fees, shipping, other relevant charges, and delivery estimates should be distinguishable.
+- **Human accountability.** The early operating model is human-assisted, with technology and AI supporting staff rather than replacing responsibility.
 
-Motolantic is being designed to make that process more understandable:
+Motolantic's role in a transaction may depend on the final service arrangement. Whether it acts as an intermediary or as the seller must be made clear to the customer for that transaction.
 
-1. **Identify** — start with a part number, photo, or vehicle information.
-2. **Verify** — clarify the component and its compatibility requirements.
-3. **Source** — investigate potential suppliers and available options.
-4. **Estimate** — explain expected costs and estimated arrival time.
-5. **Confirm** — let the customer review the offer before an order proceeds.
-6. **Follow through** — track procurement, delivery, receipt, and after-order communication.
+## Who we serve
 
-The initial operating model is human-assisted. Motolantic's role in each transaction—as an intermediary or a direct seller—must be defined according to the applicable transaction model.
+**Independent workshops** that need help locating specific, uncommon, or hard-to-source components.
 
-## Initial areas of focus
+**Vehicle owners** who want clearer information before committing to a parts purchase.
 
-**Parts and systems**
-- Suspension and chassis components, including shock absorbers.
-- Fuel pumps, spark plugs, and ignition coils.
-- Electrical components, including alternators.
+The service is being designed around practical automotive needs, not around the assumption that every request can be fulfilled. Availability, compatibility, supplier terms, and delivery estimates require case-by-case verification.
 
-**Initial vehicle direction**
-- Toyota Avanza
-- Toyota Innova Reborn and Innova Zenix
-- Modern Toyota Supra
-- Mitsubishi Pajero Sport
-- Mitsubishi Xpander
-- BYD Atto 1
+## Product and technology direction
 
-This is a development focus, not a representation of current inventory or a guarantee of fitment for every model year, trim, or vehicle variant. Compatibility must be checked for each request.
+Motolantic is developing its digital capabilities in parallel with its operating model.
+
+| Area | Direction |
+|---|---|
+| **Web Platform** | Customer-facing discovery and request flows, with dedicated workspaces for staff, technicians, and management. |
+| **AI Operations** | Internal assistance for research, coordination, summaries, and repetitive workflows. |
+| **Business data** | A structured source of truth for requests, compatibility evidence, suppliers, quotes, orders, and service records. |
+| **Governance** | Backend-enforced permissions, traceable actions, human approval for consequential decisions, and clear escalation paths. |
+
+The documented technology direction includes TypeScript/Node.js for web services, Python for AI Operations, and PostgreSQL as a planned business data layer. These are architectural directions, not a claim that every component is deployed or operating in production.
+
+### AI with boundaries
+
+Motolantic's AI operating principle is:
+
+**AI recommends. Application logic calculates. Authoritative systems record. People remain accountable.**
+
+AI may help staff investigate, compare, summarize, and coordinate. It must not invent stock availability, compatibility, prices, delivery status, or transaction outcomes. Business-critical actions require the appropriate permissions and review.
+
+## Project stage and transparency
+
+**Current stage: business and product preparation.**
+
+Motolantic is preparing its operating model, legal and administrative foundations, service workflows, and supporting technology. This repository is the public documentation and project-record hub; it is not the complete source code for every Motolantic system.
+
+For clarity:
+
+- A documented feature or workflow is not automatically an implemented feature.
+- A website or demonstration is not proof of a production-ready ordering, payment, inventory, or fulfilment system.
+- Supplier listings and estimates are not live stock or guaranteed delivery commitments.
+- No revenue, order volume, supplier coverage, or production service level is claimed here without supporting evidence.
+
+The planned company identity is **PT Motolantic Teknologi Nusantara**. Its use here describes the intended identity and does not, by itself, certify incorporation, approval of the company name, licensing, or trademark registration.
 
 ## Explore the project
 
-This repository is the public documentation and project-record hub for Motolantic. The documents below explain the business concept, product direction, technical decisions, and development history.
+This repository contains the public project overview, operating principles, technical decisions, and historical records.
 
-| Document | What it covers |
+| Document | Description |
 |---|---|
-| [Company Profile](docs/COMPANY_PROFILE.md) | Identity, vision, customers, business model, brand, and founder |
-| [Product & Operations](docs/PRODUCT_AND_OPERATIONS.md) | Part requests, compatibility, sourcing offers, orders, and follow-up |
-| [Web Platform](docs/WEB_PLATFORM.md) | Role-based workspaces, shared services, and architecture decisions |
-| [AI Operations & MotoSol](docs/AI_OPERATIONS.md) | AI workforce, Slack coordination, authorization, and systems of record |
-| [Creative Media Studio](docs/CREATIVE_MEDIA_STUDIO.md) | Media-production direction and the studio repository structure |
-| [Status & Roadmap](docs/STATUS_AND_ROADMAP.md) | Available evidence, open items, and implementation stages |
-| [Archive Index](archives/README.md) | Dated project checkpoints and historical records |
-| [Archive Guide](docs/ARCHIVE_GUIDE.md) | Documentation updates, recovery, and source references |
-| [Changelog](CHANGELOG.md) | Repository documentation changes |
+| [Company Profile](docs/COMPANY_PROFILE.md) | Business identity, vision, customers, values, and planned business model. |
+| [Product & Operations](docs/PRODUCT_AND_OPERATIONS.md) | Request handling, compatibility checks, sourcing, offers, and customer follow-through. |
+| [Web Platform](docs/WEB_PLATFORM.md) | Workspaces, shared services, and platform architecture. |
+| [AI Operations & MotoSol](docs/AI_OPERATIONS.md) | Internal AI roles, governance, tools, and coordination direction. |
+| [Creative Media Studio](docs/CREATIVE_MEDIA_STUDIO.md) | Media-production direction and studio structure. |
+| [Status & Roadmap](docs/STATUS_AND_ROADMAP.md) | Evidence-based project status, open decisions, and implementation stages. |
+| [Archive Index](archives/README.md) | Dated project checkpoints and historical records. |
+| [Archive Guide](docs/ARCHIVE_GUIDE.md) | Documentation maintenance, recovery, and source references. |
+| [Changelog](CHANGELOG.md) | Repository documentation history. |
+| [Contributing Guide](CONTRIBUTING.md) | Standards for proposing and recording documentation changes. |
 
-## Technology direction
+### Repository map
 
-The current documented direction separates language-model assistance from business-critical execution:
+- **[Motolantic](https://github.com/Motolantic/Motolantic)** — public documentation, decisions, and project archives.
+- **[motolantic-web](https://github.com/Motolantic/motolantic-web)** — dedicated web-platform source repository.
+- **motosol-agent** — a separate repository for the MotoSol agent project.
 
-- **Web Platform:** TypeScript and Node.js.
-- **AI Operations:** Python.
-- **Planned business data layer:** PostgreSQL.
-- **Execution principle:** AI can assist and recommend; deterministic application logic performs calculations; backend authorization enforces permissions.
+The existence of a repository does not, by itself, establish that its software is deployed, connected to live business data, or approved for production use.
 
-These are documented architectural directions, not a claim that every component has been deployed or is operating in production.
+## Founder
 
-### Architecture research checkpoint
+Motolantic was initiated by **Tydi Humaini**, whose practical background as an automotive mechanic informs the project's focus on component identification, fitment, procurement realities, and workshop needs.
 
-The project has retained the following technology-evaluation checkpoint:
+The project aims to combine that hands-on perspective with technology that makes sourcing clearer, more traceable, and easier to scale responsibly.
 
-| Area | Strong-status candidates | Checkpoint status |
-|---|---:|---|
-| Web Platform | 27 | Research locked |
-| AI Operations | 15 | Research locked |
-| Cybersecurity | 5 | Not marked locked in the earlier checkpoint |
-| Automotive Data | 1 | Further source research deferred |
-| **Total** | **48** | **Evaluation candidates** |
+## Brand
 
-The full record is available in the [12 October 2026 architecture checkpoint](archives/checkpoints/Motolantic_Locked_Architecture_Checkpoint_2026-10-12.md).
+| Element | Identity |
+|---|---|
+| **Tagline** | Global Parts. Local Confidence. |
+| **Brand promise** | Automotive expertise. Wider sourcing possibilities. Clearer decisions. |
+| **Night Blue** | `#10243A` |
+| **Signal Orange** | `#FF6B35` |
+| **Warm White** | `#F5F7FA` |
+| **Steel Gray** | `#667085` |
 
-“Strong-status candidates” describes the outcome of the evaluation process; it does not mean that all listed technologies have been selected, installed, or deployed. The checkpoint does not include the separate creative-media studio repositories.
+Motolantic's public voice is professional, warm, direct, and technically careful. Claims such as “original,” “official,” “in stock,” or “guaranteed fit” must be supported by evidence for the specific item and transaction.
 
-## Repository scope & project transparency
+## Contributing and responsible disclosure
 
-This repository currently serves as a place for **project documentation, recorded decisions, and recovery archives**. It should not be mistaken for the complete source code of every Motolantic system.
+Before proposing changes, read [CONTRIBUTING.md](CONTRIBUTING.md). Preserve dated historical checkpoints and record new decisions in a traceable way.
 
-The website and an order-flow simulation have been worked on outside this repository; their source code is not available here for verification. Documentation therefore distinguishes between:
+This is a public repository. Do not commit credentials, API keys, Slack webhooks, customer details, private supplier terms, personal documents, real transaction records, or database dumps. Use sanitized examples when documentation needs sample data.
 
-- decisions and proposed designs;
-- progress reported by the founder;
-- capabilities supported by available source code or system evidence.
-
-A documentation update is not, by itself, evidence of a product launch or production deployment.
-
-## Contributing & responsible handling
-
-Before changing project documentation, please read [CONTRIBUTING.md](CONTRIBUTING.md). Preserve historical checkpoints and record new decisions in dated documents so that the project's reasoning remains traceable.
-
-This is a public repository. Only material suitable for public release should be committed here. Never commit credentials, Slack webhooks, customer information, real transaction records, or database dumps.
-
-**Licensing:** No general reuse license has been established for Motolantic's own materials in this repository. Third-party components remain subject to their respective licenses.
+**Licensing:** No general reuse license has been established for Motolantic's own materials in this repository. Third-party components and assets remain subject to their respective licenses.
 
 ---
 
 <div align="center">
 
-**Motolantic**  
+**MOTOLANTIC**  
 *Global Parts. Local Confidence.*
 
 Built from Indonesia, with a global outlook.
