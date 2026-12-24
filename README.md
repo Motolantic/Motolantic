@@ -13,7 +13,7 @@
 
 An Indonesia-born automotive technology venture preparing a clearer way for workshops and vehicle owners to identify, verify, and source the parts they need.
 
-[Website](https://www.motolantic.site) · [Main Repository](https://github.com/Motolantic/Motolantic) · [Web Platform](https://github.com/Motolantic/motolantic-web)
+[Status & Roadmap](docs/STATUS_AND_ROADMAP.md) · [Main Repository](https://github.com/Motolantic/Motolantic) · [Web Platform](https://github.com/Motolantic/motolantic-web)
 
 <br/>
 
@@ -25,6 +25,16 @@ An Indonesia-born automotive technology venture preparing a clearer way for work
 </div>
 
 ---
+
+## Project snapshot
+
+| | Current position |
+|---|---|
+| **Stage** | Business and product preparation |
+| **Primary users** | Independent workshops and vehicle owners in Indonesia |
+| **Current evidence** | Public documentation, operating principles, technical decisions, and dated project records |
+| **Not yet established** | Production ordering, payment, inventory, fulfilment, or verified supplier coverage |
+| **Next useful document** | [Status & Roadmap](docs/STATUS_AND_ROADMAP.md) |
 
 ## What is Motolantic?
 
@@ -110,12 +120,12 @@ This repository contains the public project overview, operating principles, tech
 
 | Document | Description |
 |---|---|
+| [Status & Roadmap](docs/STATUS_AND_ROADMAP.md) | Evidence-based project status, open decisions, and implementation stages. |
 | [Company Profile](docs/COMPANY_PROFILE.md) | Business identity, vision, customers, values, and planned business model. |
 | [Product & Operations](docs/PRODUCT_AND_OPERATIONS.md) | Request handling, compatibility checks, sourcing, offers, and customer follow-through. |
 | [Web Platform](docs/WEB_PLATFORM.md) | Workspaces, shared services, and platform architecture. |
 | [AI Operations & MotoSol](docs/AI_OPERATIONS.md) | Internal AI roles, governance, tools, and coordination direction. |
 | [Creative Media Studio](docs/CREATIVE_MEDIA_STUDIO.md) | Media-production direction and studio structure. |
-| [Status & Roadmap](docs/STATUS_AND_ROADMAP.md) | Evidence-based project status, open decisions, and implementation stages. |
 | [Archive Index](archives/README.md) | Dated project checkpoints and historical records. |
 | [Archive Guide](docs/ARCHIVE_GUIDE.md) | Documentation maintenance, recovery, and source references. |
 | [Changelog](CHANGELOG.md) | Repository documentation history. |
@@ -125,7 +135,7 @@ This repository contains the public project overview, operating principles, tech
 
 - **[Motolantic](https://github.com/Motolantic/Motolantic)** — public documentation, decisions, and project archives.
 - **[motolantic-web](https://github.com/Motolantic/motolantic-web)** — dedicated web-platform source repository.
-- **motosol-agent** — a separate repository for the MotoSol agent project.
+- **[motosol-agent](https://github.com/Motolantic/motosol-agent)** — separate repository for the MotoSol agent project.
 
 The existence of a repository does not, by itself, establish that its software is deployed, connected to live business data, or approved for production use.
 
